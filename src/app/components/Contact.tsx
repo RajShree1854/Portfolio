@@ -127,7 +127,7 @@ export function Contact() {
             >
               <span className="tooltip-label">Let's connect!</span>
               <a
-                href="https://www.linkedin.com/in/songoku"
+                href="https://www.linkedin.com/in/rajshree1854"
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{ fontFamily: 'var(--font-mono)' }}
