@@ -148,7 +148,7 @@ export function Hero() {
               </motion.button>
 
               <motion.a
-                href="https://drive.google.com/file/d/1YFI4BJzcAEMdRDijemgOT22Mxf20Je41"
+                href="https://drive.google.com/file/d/1hUu0JeeVjru46Wm4BQDD5rEgMlttkI8G"
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{
